@@ -35,12 +35,6 @@ ENV/
 env.bak/
 venv.bak/
 
-# Large Files & Models (> 100MB to avoid GitHub limits)
-*.pkl
-*.h5
-*.model
-project/models/*.pkl
-stage_3_spatial_analysis/data/*.geojson
 
 # IDEs
 .vscode/
