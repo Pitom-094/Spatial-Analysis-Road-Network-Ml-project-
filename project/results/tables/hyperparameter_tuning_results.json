@@ -1,0 +1,31 @@
+{
+  "XGBoost": {
+    "Best Params": {
+      "subsample": 0.7,
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.5,
+      "n_estimators": 200,
+      "max_depth": 10,
+      "learning_rate": 0.03,
+      "colsample_bytree": 1.0
+    },
+    "F1 Before Tuning": 0.7263,
+    "F1 After Tuning": 0.7163,
+    "Improvement": -0.01
+  },
+  "LightGBM": {
+    "Best Params": {
+      "subsample": 0.8,
+      "reg_lambda": 1.0,
+      "reg_alpha": 0.1,
+      "num_leaves": 127,
+      "n_estimators": 300,
+      "max_depth": -1,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.8
+    },
+    "F1 Before Tuning": 0.7184,
+    "F1 After Tuning": 0.8505,
+    "Improvement": 0.1321
+  }
+}

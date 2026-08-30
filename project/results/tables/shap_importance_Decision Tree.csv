@@ -1,0 +1,26 @@
+Feature,Mean_Abs_SHAP
+season_Post-Monsoon (Autumn),0.009994
+environmental_hazard_score,0.00626
+longitude,0.005087
+traffic_control_type_Uncontrolled,0.004268
+latitude,0.004158
+traffic_control_type_Police Controlled,0.003843
+lighting_condition_Dusk,0.002998
+spatial_cluster_id_Cluster_12,0.002828
+junction_type_No Intersection,0.002828
+season_Pre-Monsoon (Summer),0.002568
+victim_category_Passenger,0.001587
+weather_condition_Overcast,0.001217
+weather_condition_Rainy,0.001206
+weather_condition_Sunny,0.000804
+traffic_control_type_Pedestrian Crossing,0.000781
+junction_type_Roundabout,0.000584
+road_classification_Regional Road,0.000558
+lighting_condition_Night,0.000556
+traffic_control_type_Police & Signal Controlled,0.000348
+traffic_control_type_Traffic Signal Controlled,0.000325
+junction_type_T-Junction,0.000277
+driver_age,0.000231
+victim_category_Pedestrian,0.000212
+is_weekend_bd,0.000123
+road_nature_Two-Lane,7.9e-05

@@ -1,0 +1,46 @@
+Feature_Name,Data_Type,Category,Description,Value_Range_Examples,Research_Role
+accident_serial_no,Integer,Identification,Unique identifier for the accident record,1 to 47680,Identifier / Index
+accident_date,Date (YYYY-MM-DD),Temporal,Standardized ISO date of crash occurrence,2007-01-01 to 2021-12-31,Temporal Dimension
+year,Integer,Temporal,Year of accident occurrence (used for temporal split),2007 to 2021,Temporal Split Key
+month,Integer,Temporal,"Month of occurrence (1 = Jan, 12 = Dec)",1 to 12,Temporal Feature
+day,Integer,Temporal,Day of the month,1 to 31,Temporal Feature
+day_name,String,Temporal,Day of the week name,Monday to Sunday,Temporal Feature
+day_of_week,Integer,Temporal,"Day of week index (0=Monday, 6=Sunday)",0 to 6,Temporal Feature
+is_weekend_bd,Binary (0/1),Temporal,Bangladesh official weekend indicator (Friday & Saturday),"0, 1",Engineered Feature
+is_weekend_intl,Binary (0/1),Temporal,International weekend indicator (Saturday & Sunday),"0, 1",Engineered Feature
+season,Categorical,Temporal/Environmental,"Bangladesh climatic season (Winter, Pre-Monsoon, Monsoon, Post-Monsoon)",4 distinct categories,Engineered Feature
+accident_hour,Integer,Temporal,Hour of crash occurrence in 24-hour format,0 to 23,Continuous / Numerical
+accident_minute,Integer,Temporal,Minute of crash occurrence,0 to 59,Numerical
+time_period,Categorical,Temporal,Segmented time-of-day period,"Morning, Afternoon, Night, Late Night",Engineered Feature
+is_morning_peak,Binary (0/1),Temporal,Morning rush hour period flag (07:00 - 10:00),"0, 1",Engineered Feature
+is_evening_peak,Binary (0/1),Temporal,Evening rush hour period flag (16:00 - 20:00),"0, 1",Engineered Feature
+is_rush_hour,Binary (0/1),Temporal,Composite rush hour flag (Morning or Evening Peak),"0, 1",Engineered Feature
+is_night_time,Binary (0/1),Temporal,Nighttime flag (18:00 to 06:00),"0, 1",Engineered Feature
+location_raw,String,Spatial,Textual description of accident intersection / corridor,"2,250 unique locations",Context / NLP Modality
+latitude,Float (Float64),Spatial,Geographic latitude coordinate in WGS84 format,20.0 to 27.0 (Dhaka region),Spatial Coordinate / GNN Node
+longitude,Float (Float64),Spatial,Geographic longitude coordinate in WGS84 format,88.0 to 93.0 (Dhaka region),Spatial Coordinate / GNN Node
+spatial_cluster_id,Categorical,Spatial,Spatial macro-cluster zone derived from coordinate K-Means,Cluster_0 to Cluster_14,Spatial Macro-Feature
+weather_condition,Categorical,Environmental,Reconciled atmospheric weather at time of accident,"Sunny, Rainy, Foggy, Overcast, Clear",Environmental Feature
+lighting_condition,Categorical,Environmental,Ambient lighting and road illumination condition,"Day, Night, Dusk, Dawn",Environmental Feature
+road_surface_type,Categorical,Infrastructure,Pavement construction type of road segment,"Paved, Unpaved/Brick",Road Geometry
+road_nature,Categorical,Infrastructure,Lane configuration of the roadway,"Single-Lane, Two-Lane",Road Geometry
+road_classification,Categorical,Infrastructure,Administrative hierarchy of the road network,"National Highway, City Road, Regional Road, Feeder Road",Road Geometry
+junction_type,Categorical,Infrastructure,Intersection geometry and road connection point type,"T-Junction, 4-Way Intersection, Roundabout, Railway Crossing, Staggered, No Intersection, Other",Road Geometry
+road_surface_condition,Categorical,Infrastructure,Physical condition of the road surface,"Dry, Wet, Good",Road Geometry
+traffic_control_type,Categorical,Traffic Control,Operational traffic control device or authority at the scene,"Uncontrolled, Police Controlled, Traffic Signal Controlled, Police & Signal, Pedestrian Crossing, Median Divider",Traffic Management
+victim_category,Categorical,Human Factor,Category of primary victim involved in the crash,"Motorcyclist, Pedestrian, Rickshaw Puller, Passenger, Driver, Cyclist, Other",Demographic Factor
+is_vulnerable_road_user,Binary (0/1),Human Factor,"Flag for Vulnerable Road Users (VRUs: Motorcycle, Pedestrian, Rickshaw, Bicycle)","0, 1",Engineered Feature
+driver_age,Integer,Human Factor,Estimated or recorded age of primary vehicle operator,14 to 80 years (Mean: 24.6),Numerical Feature
+driver_age_group,Categorical,Human Factor,Binned demographic age bracket of driver,"Young Novice (<21), Young Adult (21-30), Middle Adult (31-50), Senior (>50)",Engineered Feature
+vehicle_count,Integer,Vehicle Factor,Number of distinct vehicles involved in the collision,1 to 10 (Mode: 2),Numerical Feature
+vehicle_info,String,Vehicle Factor,Categorization of colliding vehicle types,"e.g. Motorcycle-bicycle collision, Car-pedestrian",Contextual Feature
+environmental_hazard_score,Integer,Environmental,"Composite index of adverse weather, low light, and wet surface",0 (Benign) to 3 (Severe Hazard),Engineered Composite Feature
+death_count,Integer,Casualty / Outcome,Number of fatal casualties recorded,"0, 1, 2",Outcome Variable
+injury_count,Integer,Casualty / Outcome,Number of non-fatal severe/minor injuries,0 to 4,Outcome Variable
+total_casualties,Integer,Casualty / Outcome,Sum of deaths and injuries recorded in the event,0 to 6,Outcome Variable
+composite_risk_score,Float/Integer,Casualty / Outcome,Equivalent Property Damage Only (EPDO) severity score,10*Deaths + 3*Injuries + 1*Vehicles,Continuous Risk Metric
+target_accident_intensity_4class,Categorical,Target Variable,Original 4-level accident intensity class,"Death, Extensive Injury, Minor Injury, Vehicle Collision",ML Target (Option A)
+target_severity_3class,Categorical,Target Variable,Standard 3-level transportation safety severity,"Fatal, Serious, Minor",ML Target (Option B - Recommended)
+target_risk_category_3class,Categorical,Target Variable,EPDO-based 3-level risk propensity score,"Low Risk, Medium Risk, High Risk",ML Target (Option C)
+temporal_split,Categorical,Experimentation,Temporal splitting indicator to prevent look-ahead bias,"train (2007-2018), val (2019-2020), test (2021)",Dataset Split Key
+accident_narrative,Text / String,Multimodal NLP,Detailed textual account describing accident sequence,Unstructured descriptive English text,Multimodal Text Feature

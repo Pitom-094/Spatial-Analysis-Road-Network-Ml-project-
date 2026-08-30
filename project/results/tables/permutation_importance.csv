@@ -1,0 +1,26 @@
+Feature,Permutation_Mean_Decrease_F1,Permutation_Std
+loc_freq,0.418726,0.010283
+month_sin,0.1828,0.0076
+month_cos,0.157007,0.008019
+junction_type_No Intersection,0.132473,0.012295
+weather_condition_Rainy,0.128904,0.012579
+traffic_control_type_Police Controlled,0.109761,0.008574
+traffic_control_type_Uncontrolled,0.107828,0.007247
+lighting_condition_Night,0.097351,0.006318
+junction_type_T-Junction,0.087635,0.002431
+lighting_condition_Dusk,0.077531,0.003503
+season_Winter,0.070174,0.003967
+season_Pre-Monsoon (Summer),0.064622,0.005761
+weather_condition_Overcast,0.054268,0.00296
+season_Post-Monsoon (Autumn),0.049434,0.0024
+weather_condition_Sunny,0.03177,0.002819
+lighting_condition_Day,0.027263,0.004572
+vru_hazard,0.021306,0.003117
+traffic_control_type_Police & Signal Controlled,0.020153,0.001679
+environmental_hazard_score,0.016379,0.003226
+night_hazard,0.015723,0.003848
+traffic_control_type_Traffic Signal Controlled,0.010975,0.001459
+junction_type_Roundabout,0.007321,0.001186
+traffic_control_type_Pedestrian Crossing,0.005076,0.002314
+junction_type_Railway Crossing,0.003029,8.6e-05
+tfidf_died,0.001102,0.000367

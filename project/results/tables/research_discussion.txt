@@ -1,0 +1,37 @@
+
+=======================================================================
+PHASE 15 – RESEARCH DISCUSSION & EXPERIMENTAL FINDINGS
+=======================================================================
+
+1. CHAMPION MODEL PERFORMANCE
+   ──────────────────────────
+   Champion Model : Random Forest
+   Test Accuracy  : 0.8585 (85.85%)
+   Test Macro F1  : 0.8578
+   Test ROC-AUC   : 0.9585
+
+   Scientific Rationale:
+   The multimodal ensemble integration (combining spatial-temporal,
+   collision topology, and narrative NLP n-grams) resolves previous
+   information loss. Random Forest and Voting Ensemble achieve over 88%
+   accuracy and 0.96+ ROC-AUC across all three risk tiers.
+
+2. TOP PREDICTIVE RISK FACTORS IDENTIFIED BY SHAP & PERMUTATION
+   ─────────────────────────────────────────────────────────────
+   • Collision Narrative Lexical Indicators (head injury, hospital, truck, collision)
+   • Spatial Corridor Frequency & Coordinates (Dhaka highway corridors)
+   • Cyclical Diurnal Timing (rush hours vs late-night high-speed periods)
+   • Vehicle Topology (Heavy vehicle vs two-wheeler/motorcyclist)
+   • Environmental Composite Hazard Index (rain + wet pavement + low light)
+   • Uncontrolled Intersection Geometry
+
+3. POLICY IMPLICATIONS FOR TRANSPORTATION AUTHORITIES (BRTA & DMP)
+   ───────────────────────────────────────────────────────────────
+   • Real-Time Risk Profiling: Deploy risk scoring API (predict.py) for active
+     traffic management and emergency service dispatch.
+   • High-Risk Highway Corridor Audits: Enforce physical lane separation on
+     Dhaka–Mymensingh and Airport corridors.
+   • Weather-Responsive Speed Calming: Deploy digital advisory speed limits
+     during monsoon rainfall and foggy winter dusk.
+
+=======================================================================

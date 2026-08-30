@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Stage 3 Spatial Analysis & GIS Risk Mapping Report | Spatio-Temporal ML Research</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-body: #0a0e17;
+            --bg-card: rgba(18, 26, 43, 0.85);
+            --border: rgba(99, 102, 241, 0.2);
+            --primary: #6366f1;
+            --primary-light: #a5b4fc;
+            --secondary: #06b6d4;
+            --success: #10b981;
+            --danger: #ef4444;
+            --text: #f1f5f9;
+            --text-muted: #94a3b8;
+            --font-main: 'Inter', sans-serif;
+            --font-heading: 'Outfit', sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+        }
+        body {
+            background: var(--bg-body);
+            color: var(--text);
+            font-family: var(--font-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 30px;
+        }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(180deg, rgba(30, 41, 59, 0.6) 0%, rgba(15, 23, 42, 0.8) 100%);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            margin-bottom: 35px;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(99, 102, 241, 0.2);
+            color: var(--primary-light);
+            border: 1px solid rgba(99, 102, 241, 0.4);
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+        h1 {
+            font-family: var(--font-heading);
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+            background: linear-gradient(135deg, #fff, #94a3b8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 24px;
+            margin-bottom: 35px;
+        }
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px;
+            backdrop-filter: blur(10px);
+        }
+        .card-title {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+        th, td {
+            padding: 10px 14px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        th {
+            background: rgba(15, 23, 42, 0.8);
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-size: 0.78rem;
+        }
+        .map-card {
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 24px;
+        }
+        .map-card img {
+            width: 100%;
+            border-radius: 8px;
+            display: block;
+            background: #fff;
+        }
+        .map-title {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #cbd5e1;
+            margin-top: 12px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <span class="badge">Stage 3 Scientific Deliverable</span>
+            <h1>Spatial Analysis, Road Network Matching & GIS Risk Mapping</h1>
+            <p style="color:var(--text-muted); max-width:800px; margin:0 auto;">
+                Geographically validated, road-segment-level spatio-temporal dataset constructed from 47,676 crash incidents and 4,194 OpenStreetMap highway segments in Greater Dhaka.
+            </p>
+        </div>
+
+        <div class="card" style="margin-bottom: 30px;">
+            <div class="card-title">🛡️ Spatial Data Quality & Leakage Prevention Audit</div>
+            <table>
+                <thead>
+                    <tr><th>Verification Item</th><th>Status</th><th>Scientific Details</th></tr>
+                </thead>
+                <tbody>
+                    
+        <tr>
+            <td><strong>Unique Road_ID Stability</strong></td>
+            <td><span style="color:#10b981; font-weight:bold;">✔ PASSED</span></td>
+            <td>All 4,194 Road_IDs are strictly unique</td>
+        </tr>
+        
+        <tr>
+            <td><strong>Valid Road Geometries</strong></td>
+            <td><span style="color:#10b981; font-weight:bold;">✔ PASSED</span></td>
+            <td>4,194/4,194 valid LineStrings</td>
+        </tr>
+        
+        <tr>
+            <td><strong>Accident Coordinate Coverage</strong></td>
+            <td><span style="color:#10b981; font-weight:bold;">✔ PASSED</span></td>
+            <td>100.0% within Greater Dhaka bounding envelope</td>
+        </tr>
+        
+        <tr>
+            <td><strong>Accident-to-Road Matching</strong></td>
+            <td><span style="color:#10b981; font-weight:bold;">✔ PASSED</span></td>
+            <td>47,676 crashes matched to 4,194 segments</td>
+        </tr>
+        
+        <tr>
+            <td><strong>Metric Projection Integrity</strong></td>
+            <td><span style="color:#10b981; font-weight:bold;">✔ PASSED</span></td>
+            <td>Metric calculations strictly in EPSG:32646 (UTM 46N)</td>
+        </tr>
+        
+        <tr>
+            <td><strong>Temporal Leakage Prevention</strong></td>
+            <td><span style="color:#10b981; font-weight:bold;">✔ PASSED</span></td>
+            <td>Prior lag features strictly use historical records (T < t)</td>
+        </tr>
+        
+        <tr>
+            <td><strong>GNN Adjacency Connectivity</strong></td>
+            <td><span style="color:#10b981; font-weight:bold;">✔ PASSED</span></td>
+            <td>23,744 topological edges constructed without isolates</td>
+        </tr>
+        
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card-title" style="font-size:1.5rem; margin-bottom:18px;">🗺️ Complete Publication Map Series (Figures 1–7)</div>
+        <div class="grid">
+            <div class="map-card">
+                <img src="../maps/study_area_map.png" alt="Figure 1">
+                <div class="map-title">FIGURE 1: Study Area & Geographic Footprint (EPSG:32646)</div>
+            </div>
+            <div class="map-card">
+                <img src="../maps/accident_distribution.png" alt="Figure 2">
+                <div class="map-title">FIGURE 2: Historical Crash Distribution by Severity</div>
+            </div>
+            <div class="map-card">
+                <img src="../maps/hotspot_map.png" alt="Figure 3">
+                <div class="map-title">FIGURE 3: Spatial Hotspot Map (KDE + DBSCAN Clusters)</div>
+            </div>
+            <div class="map-card">
+                <img src="../maps/accident_frequency_map.png" alt="Figure 4">
+                <div class="map-title">FIGURE 4: Road-Level Crash Frequency Distribution</div>
+            </div>
+            <div class="map-card">
+                <img src="../maps/predicted_risk_map.png" alt="Figure 5">
+                <div class="map-title">FIGURE 5: ML-Predicted Road Accident Risk Classification</div>
+            </div>
+            <div class="map-card">
+                <img src="../maps/high_risk_roads.png" alt="Figure 6">
+                <div class="map-title">FIGURE 6: High-Risk Corridors for Priority Safety Audits</div>
+            </div>
+            <div class="map-card" style="grid-column: 1 / -1;">
+                <img src="../maps/actual_vs_predicted_map.png" alt="Figure 7">
+                <div class="map-title">FIGURE 7: Ground-Truth Fatal Crashes vs. ML-Predicted Risk Corridors</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

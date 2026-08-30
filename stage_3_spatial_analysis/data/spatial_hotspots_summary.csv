@@ -1,0 +1,3 @@
+Cluster_ID,Center_Lon,Center_Lat,Total_Incidents,Fatal_Incidents,Mean_ML_High_Risk_Prob
+HOTSPOT_01,90.42377,23.82839,47409,0,0.34
+HOTSPOT_02,90.36446,23.80372,201,0,0.34

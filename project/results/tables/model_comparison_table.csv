@@ -1,0 +1,22 @@
+Model,Split,Label,Accuracy,Precision,Recall,F1 (Macro),F1 (Weighted),ROC-AUC
+Logistic Regression,Train,Logistic Regression-Train,0.414,0.3977,0.4003,0.3946,0.4171,0.5763
+Logistic Regression,Val,Logistic Regression-Val,0.4033,0.3862,0.3886,0.3827,0.4067,0.5692
+Logistic Regression,Test,Logistic Regression-Test,0.4022,0.3838,0.3859,0.3813,0.4052,0.5584
+Decision Tree,Train,Decision Tree-Train,0.6203,0.6284,0.6558,0.6194,0.6182,0.8378
+Decision Tree,Val,Decision Tree-Val,0.5801,0.5881,0.6157,0.5789,0.5769,0.8005
+Decision Tree,Test,Decision Tree-Test,0.5762,0.5835,0.6133,0.5754,0.5718,0.8021
+Random Forest,Train,Random Forest-Train,0.9288,0.9296,0.9272,0.9275,0.9282,0.9894
+Random Forest,Val,Random Forest-Val,0.8605,0.8598,0.8623,0.8598,0.8588,0.9603
+Random Forest,Test,Random Forest-Test,0.8585,0.8563,0.8618,0.8578,0.8568,0.9585
+XGBoost,Train,XGBoost-Train,0.7875,0.7911,0.8201,0.7873,0.7876,0.9444
+XGBoost,Val,XGBoost-Val,0.7292,0.7335,0.7638,0.7274,0.7269,0.9099
+XGBoost,Test,XGBoost-Test,0.7177,0.722,0.7535,0.7163,0.7145,0.9052
+LightGBM,Train,LightGBM-Train,0.9051,0.8964,0.9236,0.9066,0.9048,0.9835
+LightGBM,Val,LightGBM-Val,0.8506,0.8428,0.8744,0.8534,0.8494,0.9592
+LightGBM,Test,LightGBM-Test,0.8467,0.8399,0.8716,0.8505,0.8456,0.9569
+Voting Ensemble,Train,Voting Ensemble-Train,0.9199,0.9264,0.9141,0.9181,0.9187,0.9866
+Voting Ensemble,Val,Voting Ensemble-Val,0.8582,0.8645,0.8524,0.855,0.8552,0.9616
+Voting Ensemble,Test,Voting Ensemble-Test,0.8563,0.864,0.8497,0.8527,0.853,0.9592
+Deep MLP (ResMLP),Train,Deep MLP (ResMLP)-Train,0.8028,0.7967,0.8325,0.8031,0.8018,0.9508
+Deep MLP (ResMLP),Val,Deep MLP (ResMLP)-Val,0.7616,0.7571,0.7938,0.7627,0.7597,0.9165
+Deep MLP (ResMLP),Test,Deep MLP (ResMLP)-Test,0.755,0.7509,0.7882,0.756,0.7527,0.9137

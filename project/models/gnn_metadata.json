@@ -1,0 +1,27 @@
+{
+  "n_nodes": 8,
+  "n_edges": 26,
+  "node_feature_dim": 9,
+  "node_feature_names": [
+    "accident_hour",
+    "latitude",
+    "longitude",
+    "driver_age",
+    "vehicle_count",
+    "environmental_hazard_score",
+    "is_rush_hour",
+    "is_night_time",
+    "is_vulnerable_road_user"
+  ],
+  "cluster_ids": [
+    "Cluster_0",
+    "Cluster_10",
+    "Cluster_12",
+    "Cluster_2",
+    "Cluster_4",
+    "Cluster_5",
+    "Cluster_7",
+    "Cluster_9"
+  ],
+  "threshold_km": 15.0
+}

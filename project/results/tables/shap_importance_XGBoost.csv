@@ -1,0 +1,26 @@
+Feature,Mean_Abs_SHAP
+loc_freq,0.956814
+month_sin,0.225946
+month_cos,0.21971
+weather_condition_Rainy,0.132258
+lighting_condition_Night,0.106005
+junction_type_No Intersection,0.105784
+traffic_control_type_Police Controlled,0.100469
+environmental_hazard_score,0.094541
+traffic_control_type_Uncontrolled,0.089081
+lighting_condition_Dusk,0.086864
+weather_condition_Sunny,0.069828
+lighting_condition_Day,0.067109
+junction_type_T-Junction,0.058642
+weather_condition_Overcast,0.051992
+night_hazard,0.048593
+season_Post-Monsoon (Autumn),0.045805
+season_Winter,0.042609
+season_Pre-Monsoon (Summer),0.040879
+vru_hazard,0.026681
+latitude,0.012047
+tfidf_died,0.011723
+traffic_control_type_Police & Signal Controlled,0.011178
+tfidf_hits,0.010354
+traffic_control_type_Traffic Signal Controlled,0.010193
+traffic_control_type_Pedestrian Crossing,0.009878

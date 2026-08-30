@@ -1,0 +1,53 @@
+{
+  "project_title": "A Spatio-Temporal Explainable Machine Learning Framework for Road Accident Risk Prediction",
+  "stage": "Stage 3 - Spatial Analysis, Road Network Integration & GIS Risk Mapping",
+  "timestamp_utc": "2026-08-29T06:03:04.082269Z",
+  "platform": {
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26200",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+    "python_version": "3.14.0"
+  },
+  "library_versions": {
+    "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+    "geopandas": "1.1.4",
+    "shapely": "2.1.2",
+    "osmnx": "2.1.1",
+    "networkx": "3.6.1",
+    "numpy": "2.3.4",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.8"
+  },
+  "spatial_crs_parameters": {
+    "geographic_crs": "EPSG:4326",
+    "projected_metric_crs": "EPSG:32646",
+    "utm_zone": "46N",
+    "datum": "WGS 84",
+    "metric_unit": "meters"
+  },
+  "geographic_bounds": {
+    "bangladesh_national": {
+      "min_lat": 20.5,
+      "max_lat": 26.7,
+      "min_lon": 88.0,
+      "max_lon": 92.7
+    },
+    "dhaka_study_area": {
+      "min_lat": 23.6,
+      "max_lat": 24.45,
+      "min_lon": 90.3,
+      "max_lon": 90.65
+    }
+  },
+  "spatial_matching_thresholds_m": {
+    "high_confidence_m": 30.0,
+    "moderate_confidence_m": 100.0,
+    "low_confidence_m": 250.0
+  },
+  "random_seed": 42,
+  "reproducible_pipeline_command": "python stage_3_spatial_analysis/run_full_pipeline.py"
+}

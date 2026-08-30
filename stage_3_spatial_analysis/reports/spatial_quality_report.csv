@@ -1,0 +1,8 @@
+Test,Status,Details
+Unique Road_ID Stability,PASSED,"All 4,194 Road_IDs are strictly unique"
+Valid Road Geometries,PASSED,"4,194/4,194 valid LineStrings"
+Accident Coordinate Coverage,PASSED,100.0% within Greater Dhaka bounding envelope
+Accident-to-Road Matching,PASSED,"47,676 crashes matched to 4,194 segments"
+Metric Projection Integrity,PASSED,Metric calculations strictly in EPSG:32646 (UTM 46N)
+Temporal Leakage Prevention,PASSED,Prior lag features strictly use historical records (T < t)
+GNN Adjacency Connectivity,PASSED,"23,744 topological edges constructed without isolates"
